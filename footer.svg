@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="94" viewBox="0 0 1100 94">
+  <title>Closing wave</title>
+  <defs>
+    <linearGradient id="ocean" x2="1" y2="0">
+      <stop stop-color="#090d19"/>
+      <stop offset=".47" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <path id="wave" d="M0 0H1100V191Q907 137 616 185T0 191Z"/>
+  </defs>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink" fill="url(#ocean)" transform="translate(1100 94) scale(-1 -.435)">
+    <use xlink:href="#wave" opacity=".52" transform="translate(0 8)"/>
+    <path d="M0 0H1100V164C784 254 533 125 0 211Z" opacity=".68"/>
+    <path d="M0 0H1100V156C768 207 424 138 0 181Z"/>
+  </g>
+</svg>
