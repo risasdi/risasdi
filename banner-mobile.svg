@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="296" viewBox="0 0 640 296" role="img" aria-labelledby="title desc">
+  <title id="title">Risas Daud Ibrahim</title>
+  <desc id="desc">Digital Marketing Specialist and Full-Stack Web Developer in Bandung, Indonesia</desc>
+  <rect width="640" height="296" fill="#F5ECE8"/>
+  <path fill="#B23A34" d="M32 34h16v16H56z"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#1C1514">
+    <text x="60" y="50" font-size="22" font-weight="bold" letter-spacing="3">BANDUNG, INDONESIA</text>
+    <text x="29" y="132" font-size="61" font-weight="bold" letter-spacing="-2.8">Risas Daud Ibrahim</text>
+    <text x="32" y="202" font-size="32">Digital Marketing Specialist<tspan x="32" dy="43">&amp; Full-Stack Web Developer</tspan></text>
+  </g>
+  <defs>
+    <path id="arrow" d="M0 0H184V184H150V58L24 184L0 160L126 34H0Z"/>
+  </defs>
+  <g transform="translate(-42 146) scale(.56)" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" stroke="#B23A34" stroke-width="2">
+    <use xlink:href="#arrow" x="894" y="108" opacity=".24"/>
+    <use xlink:href="#arrow" x="914" y="88" opacity=".45"/>
+    <use xlink:href="#arrow" x="934" y="68" opacity=".7"/>
+    <use xlink:href="#arrow" x="954" y="48" fill="#B23A34"/>
+  </g>
+</svg>
