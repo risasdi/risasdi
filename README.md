@@ -25,10 +25,14 @@ At **Nusantara Indah Property**, I built the website and managed the ads. That m
 ```yaml
 name: Risas Daud Ibrahim
 location: Bandung, Indonesia
-education: Information Systems, Telkom University
-focus: [Web Development, Digital Marketing, AI]
+degree: Information Systems
+school: Telkom University
+focus:
+  - Full-stack development
+  - Digital marketing
+  - AI and automation
 languages: [Indonesian, English]
-portfolio: https://risasdaud.vercel.app
+site: risasdaud.vercel.app
 ```
 
 <br>
