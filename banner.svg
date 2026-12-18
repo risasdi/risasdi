@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Risas Daud Ibrahim</title>
+  <desc id="desc">Digital Marketing Specialist and Full-Stack Web Developer in Bandung, Indonesia</desc>
+  <rect width="1200" height="320" fill="#F5ECE8"/>
+  <path fill="#B23A34" d="M56 52h16v16H56z"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#1C1514">
+    <text x="87" y="68" font-size="23" font-weight="bold" letter-spacing="3">BANDUNG, INDONESIA</text>
+    <text x="50" y="174" font-size="88" font-weight="bold" letter-spacing="-4">Risas Daud Ibrahim</text>
+    <text x="55" y="244" font-size="34" letter-spacing="-0.7">Digital Marketing Specialist &amp; Full-Stack Web Developer</text>
+  </g>
+  <defs>
+    <path id="arrow" d="M0 0H184V184H150V58L24 184L0 160L126 34H0Z"/>
+  </defs>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" stroke="#B23A34" stroke-width="2">
+    <use xlink:href="#arrow" x="894" y="108" opacity=".24"/>
+    <use xlink:href="#arrow" x="914" y="88" opacity=".45"/>
+    <use xlink:href="#arrow" x="934" y="68" opacity=".7"/>
+    <use xlink:href="#arrow" x="954" y="48" fill="#B23A34"/>
+  </g>
+</svg>
