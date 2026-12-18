@@ -1,13 +1,18 @@
-<a href="https://risasdaud.vercel.app/"><img src="./banner.svg" width="100%" alt="Risas Daud Ibrahim — Digital Marketing Specialist &amp; Full-Stack Web Developer in Bandung, Indonesia"></a>
+<a href="https://risasdaud.vercel.app/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/risasdi/risasdi/main/banner-mobile.svg">
+    <img src="./banner.svg" width="100%" alt="Risas Daud Ibrahim — Digital Marketing Specialist &amp; Full-Stack Web Developer in Bandung, Indonesia">
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://risasdaud.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://risasdaud.vercel.app/id">Bahasa Indonesia</a> &nbsp;·&nbsp;
+  <a href="https://risasdaud.vercel.app/id">ID</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/risasdi/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://risasdaud.vercel.app/CV-Risas-Daud-Ibrahim.pdf">CV (PDF)</a>
+  <a href="https://risasdaud.vercel.app/CV-Risas-Daud-Ibrahim.pdf">CV</a>
 </p>
 
-Hi, I’m **Risas**. I build websites and run the campaigns that bring people to them. When I’m setting up tracking, I start with one question. **Which ad led to a real conversation with a customer?**
+Hi, I’m **Risas**. I build websites and run the campaigns that bring people to them. I use campaign data to answer one question — **which ad led to this WhatsApp conversation?**
 
 ## Selected work
 
