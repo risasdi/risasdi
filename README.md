@@ -89,11 +89,6 @@ I designed the pages in **FigCraft**, used **Codex and Gemini** to help write th
 
 ## 🚀 Featured Projects
 
-<p>
-  <a href="https://nusantaraindahproperty.my.id/"><img width="49%" src="https://raw.githubusercontent.com/risasdi/my-portofolio/e9a13648de04f1d1abafd50dec3a25ff76cf2473/docs/assets/nusantaraindahproperty-preview.png" alt="Nusantara Indah Property website and mortgage calculator"></a>
-  <a href="https://irisofc.my.id/"><img width="49%" src="https://raw.githubusercontent.com/risasdi/my-portofolio/e9a13648de04f1d1abafd50dec3a25ff76cf2473/docs/assets/irisofc-preview.png" alt="IRIS Official community website"></a>
-</p>
-
 <table>
 <tr>
 <td width="50%" valign="top">
