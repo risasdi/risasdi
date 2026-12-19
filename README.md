@@ -9,6 +9,8 @@
     <a href="https://risasdaud.vercel.app/"><img alt="Website" height="28" src="https://img.shields.io/badge/Website-0284A6?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a>
     <a href="https://risasdaud.vercel.app/CV-Risas-Daud-Ibrahim.pdf"><img alt="Download CV" height="28" src="https://img.shields.io/badge/Download%20CV-1E3A8A?style=for-the-badge"></a>
     <a href="https://www.linkedin.com/in/risasdi/"><img alt="LinkedIn" height="28" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+    <a href="https://www.instagram.com/risasdi/"><img alt="Instagram" height="28" src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&amp;logo=instagram&amp;logoColor=white"></a>
+    <a href="mailto:daudibrahim12390@gmail.com"><img alt="Email" height="28" src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
     <a href="https://risasdaud.vercel.app/#contact"><img alt="Contact" height="28" src="https://img.shields.io/badge/Contact-047857?style=for-the-badge"></a>
   </p>
 </div>
@@ -154,6 +156,8 @@ Working on a website, a campaign or an AI assistant? Tell me what you want your 
 <p align="center">
   <a href="https://risasdaud.vercel.app/"><img alt="Portfolio · Risas Daud" height="28" src="https://img.shields.io/badge/Portfolio-Risas%20Daud-0284A6?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a>
   <a href="https://www.linkedin.com/in/risasdi/"><img alt="LinkedIn · risasdi" height="28" src="https://img.shields.io/badge/LinkedIn-risasdi-0A66C2?style=for-the-badge"></a>
+  <a href="https://www.instagram.com/risasdi/"><img alt="Instagram · @risasdi" height="28" src="https://img.shields.io/badge/Instagram-%40risasdi-C13584?style=for-the-badge&amp;logo=instagram&amp;logoColor=white"></a>
+  <a href="mailto:daudibrahim12390@gmail.com"><img alt="Email" height="28" src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
   <a href="https://github.com/risasdi"><img alt="GitHub · risasdi" height="28" src="https://img.shields.io/badge/GitHub-risasdi-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
